@@ -1,11 +1,11 @@
-l'IGN mets en libre téléchargement les fichiers du [RGEALTI 5m](https://geoservices.ign.fr/rgealti#telechargement5m)
+l'IGN mets en libre téléchargement les fichiers du [**RGEALTI 5m**](https://geoservices.ign.fr/rgealti#telechargement5m)
 
-vous pouvez les utiliser directement dans QMapShack après les avoir téléchargés et décompressés pour obtenir les atitudes ou les pentes et un ombrage du relief.
+vous pouvez les utiliser directement dans **QMapShack** après les avoir téléchargés et décompressés pour obtenir les atitudes ou les pentes et un ombrage du relief.
 
-la manipulation est la même que celle décrite dans la documentation de QMapShack pour les [DEM](https://github.com/Maproom/qmapshack/wiki/DocInstallMapDem#installing-raster-maps-or-dem-data) a quelques détails près.
+la manipulation est la même que celle décrite dans la documentation de **QMapShack** pour les [**DEM**](https://github.com/Maproom/qmapshack/wiki/DocInstallMapDem#installing-raster-maps-or-dem-data) a quelques détails près.
 
 lors de l'utilisation du **générateur de VRT** vous devez
-- donner le chemin d'accès au fichier *.prj fourni par l'IGN dans le champ "projection cible"
+- donner le chemin d'accès au fichier *.prj fourni par l'IGN dans le champ "projection cible" *(vous pouvez le renommer et le placer où bon vous semble)*
 - renseigner les champs suivant comme sur la copie d'écran
 
 ![alt](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/VRT.png)
