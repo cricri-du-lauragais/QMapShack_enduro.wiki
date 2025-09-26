@@ -9,3 +9,20 @@ lors de l'utilisation du **générateur de VRT** vous devez
 - renseigner les champs suivant comme sur la copie d'écran
 
 ![alt](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/VRT.png)
+
+A l'utilisation sur la zone couverte par le VRT que vous venez de créer vous obtiendrez cette précision d'affichage
+(ici sur une mine à ciel ouvert)
+
+![5m](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/5m.png)
+
+avec l'affichage des pentes
+
+![5m pentes](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/5m_pente.png)
+
+par rapport à la précision fourni par les DEM 30m habituels
+
+![30m](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/30m.png)
+
+et les pentes
+
+![30m pentes](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/30m_pente.png)
