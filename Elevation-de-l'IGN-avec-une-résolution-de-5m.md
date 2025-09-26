@@ -26,3 +26,8 @@ par rapport à la précision fourni par les DEM 30m habituels
 et les pentes
 
 ![30m pentes](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/30m_pente.png)
+
+Enfin si vous utilisez cette ["carte" en ligne de l'IGN](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/online%20maps/IGN_LIDAR.tms) qui propose un ombrage du relief sur le territoire Français avec une résolution de 1m, visuellement vous obtiendrez cette précision
+
+![1m](https://github.com/cricri-du-lauragais/QMapShack_enduro/blob/main/screenshots/legende/1m.png)
+
